@@ -34,7 +34,7 @@ Sou um desenvolvedor em formação, com interesse em **análise de dados**, **de
 |--------|-----------|------------|
 | [Repositorio_number_1](https://github.com/Arthurnv1709/Repositorio_number_1) | Primeiro repositório de estudos e experimentos | Jupyter Notebook |
 | [Pandas_2](https://github.com/Arthurnv1709/Pandas_2) | Estudos e exercícios com a biblioteca Pandas | Jupyter Notebook |
-| [Website.teste](https://github.com/Arthurnv1709/Website.teste) | Projeto de desenvolvimento web | HTML |
+| [Arthurnv1709.github.io](https://arthurnv1709.github.io) | Portfólio Web | HTML |
 | [portfolioHUB](https://github.com/Arthurnv1709/portfolioHUB) | Portfólio pessoal em PDF | — |
 
 ---
